@@ -1,0 +1,23 @@
+# Python Virtual Environment
+venv/
+ENV/
+env/
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Output Data (Collected proofs)
+Flight_Pricing_Methodology_Proof.csv
+Flight_Pricing_Methodology_Proof.xlsx
+
+# Project/IDE specific
+.vscode/
+.idea/
+.DS_Store
+
+# Scraping generated logs/drivers if any
+chromedriver.exe
+*.log
